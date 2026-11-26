@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{CANON}}">
+<link rel="alternate" hreflang="de" href="{{ALT_DE}}">
+<link rel="alternate" hreflang="en" href="{{ALT_EN}}">
+<link rel="alternate" hreflang="x-default" href="{{ALT_EN}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{CANON}}">
+<meta property="og:image" content="{{OG}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="{{FAVICON}}">
+<style>
+:root{--bg:#f6f6f4;--surface:#fff;--ink:#111318;--ink2:#3b3f47;--muted:#6b7079;--line:#e4e4e0;--accent:#e4472b;--accent-soft:#fdeee9;--ok:#1f7a4d;--radius:14px;--shadow:0 1px 2px rgba(16,18,24,.06),0 4px 16px rgba(16,18,24,.06)}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.bar{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.bar .in{max-width:1080px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;text-decoration:none;font-size:1rem}
+.logo i{min-width:28px;padding:0 5px;height:28px;border-radius:8px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:.9rem;font-weight:800}
+.lang{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px;font:inherit;font-size:.85rem;cursor:pointer;color:var(--ink2)}
+.main{max-width:1080px;margin:0 auto;padding:0 20px 56px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:10px;padding:13px 22px;font:inherit;font-size:1rem;font-weight:600;cursor:pointer;background:var(--ink);color:#fff;text-decoration:none;transition:background .15s,opacity .15s}
+.btn:hover{background:#2a2e36}
+.btn.acc{background:var(--accent)}.btn.acc:hover{background:#c93a20}
+.btn.ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}.btn.ghost:hover{background:#f0f0ec}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.link{background:none;border:0;color:var(--muted);font:inherit;font-size:.9rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:8px}
+.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.muted{color:var(--muted)}
+.hide{display:none!important}
+.banner{background:var(--accent-soft);border:1px solid #f6cfc4;border-radius:12px;padding:12px 16px;margin:0 auto 18px;color:var(--ink2);max-width:760px;font-size:.95rem}
+/* Test */
+.sortkopf{padding:30px 0 18px;text-align:center}
+.sortkopf h1{font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.12;letter-spacing:-.022em;margin:8px 0 8px}
+.sortkopf p{margin:0 auto;color:var(--ink2);max-width:36em}
+.progress{max-width:760px;margin:0 auto 14px;display:flex;align-items:center;gap:12px;font-size:.82rem;color:var(--muted)}
+.progress .b{flex:1;height:6px;background:#e7e7e3;border-radius:3px;overflow:hidden}
+.progress .b i{display:block;height:6px;background:var(--accent);border-radius:3px;transition:width .3s}
+.board{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:760px;margin:0 auto;user-select:none;-webkit-user-select:none}
+.col{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px}
+.col h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 12px;font-weight:600;display:flex;justify-content:space-between}
+.liste{display:grid;gap:10px}
+.feld{height:clamp(118px,19vw,150px);border-radius:12px;position:relative}
+.pool .feld.leer{border:1.5px dashed var(--line);background:#fafaf8}
+.ziel .feld{background:#fafaf8;border:1.5px dashed #cfcfc9;display:flex;align-items:center;justify-content:center}
+.ziel .feld.voll{border-color:transparent;background:transparent}
+.ziel .feld.drop,.pool.drop .feld.leer{border-color:var(--accent);background:var(--accent-soft)}
+.platzlabel{display:flex;flex-direction:column;align-items:center;color:#9a9ea6;font-size:.82rem;font-weight:500;pointer-events:none}
+.platzlabel b{font-size:1.6rem;color:#b9bcc2;font-weight:700;line-height:1;margin-bottom:2px}
+.nr{position:absolute;top:8px;left:8px;z-index:3;min-width:26px;height:26px;padding:0 7px;border-radius:13px;background:var(--ink);color:#fff;font-size:.8rem;font-weight:700;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.meme{width:100%;height:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);touch-action:none;cursor:grab;display:flex;flex-direction:column;transition:box-shadow .15s}
+.meme:hover{box-shadow:0 2px 4px rgba(16,18,24,.08),0 8px 22px rgba(16,18,24,.1)}
+.meme.ziehen{position:fixed;z-index:60;pointer-events:none;box-shadow:0 18px 40px rgba(16,18,24,.22);cursor:grabbing}
+.meme .bild{flex:1;min-height:0;background:#f3f3f0;display:flex;align-items:center;justify-content:center}
+.meme .bild img{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none}
+.meme .nm{font-size:.8rem;font-weight:600;padding:6px 10px 7px;border-top:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ersatz{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:10px 12px;text-align:left;background:linear-gradient(135deg,#f3f3f0,#ebebe6)}.ersatz b{font-size:.9rem;color:var(--ink)}.ersatz span{font-size:.74rem;color:var(--ink2);line-height:1.3}
+.sortfuss{max-width:760px;margin:18px auto 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sortfuss .hinweis{font-size:.85rem;color:var(--muted)}
+/* Infos unter dem Test */
+.info{max-width:1080px;margin:0 auto}
+.section{padding:36px 0 8px;border-top:1px solid var(--line);margin-top:44px}
+.section h2{font-size:1.45rem;letter-spacing:-.015em;margin:6px 0 20px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.step b{display:flex;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;align-items:center;justify-content:center;font-size:.9rem;margin-bottom:12px}
+.step p{margin:0;color:var(--ink2)}
+.types{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
+.tcard:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.tcard .th{aspect-ratio:4/3;background:#f1f1ee;overflow:hidden}
+.tcard .th img{width:100%;height:100%;object-fit:cover;display:block}
+.tcard div.t{padding:12px 14px;font-weight:600;font-size:.95rem}
+.tcard div.t small{display:block;font-weight:400;color:var(--muted);font-size:.8rem;margin-top:2px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:12px;color:var(--muted);font-size:.85rem}
+.facts span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent);margin-right:7px;vertical-align:middle}
+/* Ergebnis */
+.erg{max-width:880px;margin:0 auto;padding-top:32px}
+.ergkopf{display:grid;grid-template-columns:280px 1fr;gap:28px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
+.ergkopf .mask{border-radius:12px;overflow:hidden;background:#f3f3f0;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.ergkopf .mask img{width:100%;height:100%;object-fit:contain}
+.ergkopf h1{font-size:clamp(1.7rem,3.6vw,2.4rem);letter-spacing:-.02em;margin:6px 0 10px;line-height:1.1}
+.ergkopf p{color:var(--ink2);margin:0 0 14px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:.93rem;margin:0}
+.kv dt{color:var(--muted)}.kv dd{margin:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.panel h2{font-size:1rem;margin:0 0 12px}
+.ax{margin:12px 0}
+.ax .l{display:flex;justify-content:space-between;font-size:.92rem}
+.ax .l b{font-weight:600}
+.ax .b{height:8px;background:#ececE8;border-radius:4px;overflow:hidden;margin-top:6px}
+.ax .b i{display:block;height:8px;background:var(--accent);border-radius:4px}
+.ax .zwei{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted);margin-top:4px}
+.meme .ersatz b{display:none}.meme .ersatz span{font-size:.8rem}.top3 .ersatz,.tcard .ersatz{padding:6px}.top3 .ersatz span{display:none}.top3 .ersatz b{font-size:.62rem;line-height:1.2}
+.hinweis-klein{font-size:.82rem;color:var(--muted);margin-top:14px}
+.top3{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.top3 li{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center}
+.top3 .th{width:56px;height:56px;border-radius:8px;overflow:hidden;background:#f1f1ee;border:1px solid var(--line)}
+.top3 .th img{width:100%;height:100%;object-fit:cover}
+.top3 small{display:block;color:var(--muted)}
+.vergleich{text-align:center}
+.vergleich .zahl{font-size:2.6rem;font-weight:800;letter-spacing:-.02em;color:var(--accent);line-height:1.1;margin:6px 0}
+.share{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.msg{min-height:1.3em;color:var(--ok);font-size:.9rem;margin-top:8px}
+.rangliste{columns:2;padding-left:22px;margin:8px 0 0;font-size:.9rem}
+.rangliste li{break-inside:avoid;margin:3px 0}
+details.panel summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);background:var(--surface);margin-top:40px}
+footer .in{max-width:1080px;margin:0 auto;padding:24px 20px;font-size:.8rem;color:var(--muted);line-height:1.6}
+footer a{color:var(--ink2)}
+@media (max-width:820px){
+  .steps{grid-template-columns:1fr}.types{grid-template-columns:repeat(2,1fr)}
+  .ergkopf{grid-template-columns:1fr}.ergkopf .mask{max-width:320px;margin:0 auto;width:100%}
+  .grid2{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .main{padding:0 12px 40px}.board{gap:8px}.col{padding:8px;border-radius:12px}.col h2{font-size:.7rem;margin-bottom:8px}
+  .meme .nm{font-size:.72rem;padding:5px 7px}.sortkopf{padding:20px 0 14px}.btn{padding:12px 18px}
+  .feld{height:122px}
+  .sortkopf h1{font-size:1.45rem}.sortkopf p{font-size:.92rem}
+  .sortfuss{position:sticky;bottom:0;z-index:15;background:rgba(246,246,244,.96);backdrop-filter:blur(6px);margin:12px -12px 0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+}
+</style>
+<script data-goatcounter="https://schrauberbits.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="bar"><div class="in"><a class="logo" href="{{HOME}}"><i>{{LOGO}}</i><span>{{MARKE}}</span></a><button class="lang" id="langBtn" type="button">{{LANG_SWITCH}}</button></div></header>
+<main class="main">
+
+  <section id="s-sort">
+    <div class="sortkopf">
+      <div class="eyebrow" id="t-eyebrow">{{EYEBROW}}</div>
+      <h1 id="t-h1">{{H1}}</h1>
+      <p id="t-sub">{{SUB}}</p>
+    </div>
+    <div class="banner hide" id="vsBanner"></div>
+    <div class="progress"><span id="seiteTxt">{{RUNDE1}}</span><span class="b"><i id="prog" style="width:0"></i></span></div>
+    <div class="board">
+      <div class="col pool" id="pool"><h2><span id="t-pool">{{POOL}}</span></h2><div class="liste" id="poolListe"></div></div>
+      <div class="col ziel" id="ziel"><h2><span id="t-ziel">{{ZIEL}}</span></h2><div class="liste" id="zielListe"></div></div>
+    </div>
+    <noscript><div class="banner">{{NOSCRIPT}}</div></noscript>
+    <div class="sortfuss"><button class="link hide" id="resetBtn" type="button"></button><span class="hinweis" id="t-hint">{{HINT}}</span><button class="btn acc" id="weiterBtn" type="button" disabled>{{WEITER}}</button></div>
+    <div class="facts" id="t-facts">{{FACTS}}</div>
+  </section>
+
+  <section id="s-erg" class="hide">
+    <div class="erg">
+      <div class="ergkopf">
+        <div class="mask" id="ergMeme"></div>
+        <div>
+          <div class="eyebrow" id="t-dein"></div>
+          <h1 id="ergName"></h1>
+          <p id="ergText"></p>
+          <dl class="kv"><dt id="t-plus"></dt><dd id="ergPlus"></dd><dt id="t-acht"></dt><dd id="ergAcht"></dd></dl>
+          <div class="share">
+            <button class="btn acc" id="storyBtn" type="button"></button>
+            <button class="btn" id="vsBtn" type="button"></button>
+            <button class="btn ghost" id="kopierBtn" type="button"></button>
+          </div>
+          <div class="msg" id="msg" role="status"></div>
+        </div>
+      </div>
+      <div class="panel vergleich hide" id="vergleich" style="margin-top:16px"></div>
+      <div class="grid2">
+        <div class="panel"><h2 id="t-achsen"></h2><div id="achsen"></div></div>
+        <div class="panel"><h2 id="t-warum"></h2><ol class="top3" id="warum"></ol></div>
+      </div>
+      <details class="panel" style="margin-top:16px"><summary id="t-rang"></summary><ol class="rangliste" id="rangliste"></ol></details>
+      <div style="text-align:center;margin-top:10px"><button class="link" id="nochmalBtn" type="button"></button></div>
+    </div>
+  </section>
+
+  <div class="info" id="info">
+    <div class="section"><div class="eyebrow" id="t-howE">{{HOW_E}}</div><h2 id="t-howT">{{HOW_T}}</h2><div class="steps" id="t-how">{{HOW}}</div></div>
+    <div class="section"><div class="eyebrow" id="t-typenE">{{TYPEN_E}}</div><h2 id="t-typenT">{{TYPEN_T}}</h2><div class="types" id="t-typen">{{TYPEN_KARTEN}}</div></div>
+  </div>
+</main>
+<footer><div class="in" id="fuss">{{FUSS}}</div></footer>

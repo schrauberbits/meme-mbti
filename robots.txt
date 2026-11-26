@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://schrauberbits.github.io/meme-mbti/sitemap.xml

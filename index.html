@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Welcher der 16 Persönlichkeitstypen bist du? Der Meme-Test</title>
+<meta name="description" content="Ordne 20 bekannte Memes danach, wie gut sie dich beschreiben – heraus kommt dein Vier-Buchstaben-Typ (z. B. INFP oder ESTJ) nach dem Myers-Briggs-Modell. Kostenlos, ohne Anmeldung, etwa 4 Minuten.">
+<link rel="canonical" href="https://schrauberbits.github.io/meme-mbti/">
+<link rel="alternate" hreflang="de" href="https://schrauberbits.github.io/meme-mbti/">
+<link rel="alternate" hreflang="en" href="https://schrauberbits.github.io/meme-mbti/en/">
+<link rel="alternate" hreflang="x-default" href="https://schrauberbits.github.io/meme-mbti/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Welcher der 16 Persönlichkeitstypen bist du? Der Meme-Test">
+<meta property="og:description" content="Ordne 20 bekannte Memes danach, wie gut sie dich beschreiben – heraus kommt dein Vier-Buchstaben-Typ (z. B. INFP oder ESTJ) nach dem Myers-Briggs-Modell. Kostenlos, ohne Anmeldung, etwa 4 Minuten.">
+<meta property="og:url" content="https://schrauberbits.github.io/meme-mbti/">
+<meta property="og:image" content="https://schrauberbits.github.io/meme-mbti/og/start-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111318'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='26' font-weight='700' fill='%23fff' text-anchor='middle'%3E16%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#f6f6f4;--surface:#fff;--ink:#111318;--ink2:#3b3f47;--muted:#6b7079;--line:#e4e4e0;--accent:#e4472b;--accent-soft:#fdeee9;--ok:#1f7a4d;--radius:14px;--shadow:0 1px 2px rgba(16,18,24,.06),0 4px 16px rgba(16,18,24,.06)}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.bar{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.bar .in{max-width:1080px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;text-decoration:none;font-size:1rem}
+.logo i{min-width:28px;padding:0 5px;height:28px;border-radius:8px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:.9rem;font-weight:800}
+.lang{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px;font:inherit;font-size:.85rem;cursor:pointer;color:var(--ink2)}
+.main{max-width:1080px;margin:0 auto;padding:0 20px 56px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:10px;padding:13px 22px;font:inherit;font-size:1rem;font-weight:600;cursor:pointer;background:var(--ink);color:#fff;text-decoration:none;transition:background .15s,opacity .15s}
+.btn:hover{background:#2a2e36}
+.btn.acc{background:var(--accent)}.btn.acc:hover{background:#c93a20}
+.btn.ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}.btn.ghost:hover{background:#f0f0ec}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.link{background:none;border:0;color:var(--muted);font:inherit;font-size:.9rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:8px}
+.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.muted{color:var(--muted)}
+.hide{display:none!important}
+.banner{background:var(--accent-soft);border:1px solid #f6cfc4;border-radius:12px;padding:12px 16px;margin:0 auto 18px;color:var(--ink2);max-width:760px;font-size:.95rem}
+/* Test */
+.sortkopf{padding:30px 0 18px;text-align:center}
+.sortkopf h1{font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.12;letter-spacing:-.022em;margin:8px 0 8px}
+.sortkopf p{margin:0 auto;color:var(--ink2);max-width:36em}
+.progress{max-width:760px;margin:0 auto 14px;display:flex;align-items:center;gap:12px;font-size:.82rem;color:var(--muted)}
+.progress .b{flex:1;height:6px;background:#e7e7e3;border-radius:3px;overflow:hidden}
+.progress .b i{display:block;height:6px;background:var(--accent);border-radius:3px;transition:width .3s}
+.board{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:760px;margin:0 auto;user-select:none;-webkit-user-select:none}
+.col{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px}
+.col h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 12px;font-weight:600;display:flex;justify-content:space-between}
+.liste{display:grid;gap:10px}
+.feld{height:clamp(118px,19vw,150px);border-radius:12px;position:relative}
+.pool .feld.leer{border:1.5px dashed var(--line);background:#fafaf8}
+.ziel .feld{background:#fafaf8;border:1.5px dashed #cfcfc9;display:flex;align-items:center;justify-content:center}
+.ziel .feld.voll{border-color:transparent;background:transparent}
+.ziel .feld.drop,.pool.drop .feld.leer{border-color:var(--accent);background:var(--accent-soft)}
+.platzlabel{display:flex;flex-direction:column;align-items:center;color:#9a9ea6;font-size:.82rem;font-weight:500;pointer-events:none}
+.platzlabel b{font-size:1.6rem;color:#b9bcc2;font-weight:700;line-height:1;margin-bottom:2px}
+.nr{position:absolute;top:8px;left:8px;z-index:3;min-width:26px;height:26px;padding:0 7px;border-radius:13px;background:var(--ink);color:#fff;font-size:.8rem;font-weight:700;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.meme{width:100%;height:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);touch-action:none;cursor:grab;display:flex;flex-direction:column;transition:box-shadow .15s}
+.meme:hover{box-shadow:0 2px 4px rgba(16,18,24,.08),0 8px 22px rgba(16,18,24,.1)}
+.meme.ziehen{position:fixed;z-index:60;pointer-events:none;box-shadow:0 18px 40px rgba(16,18,24,.22);cursor:grabbing}
+.meme .bild{flex:1;min-height:0;background:#f3f3f0;display:flex;align-items:center;justify-content:center}
+.meme .bild img{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none}
+.meme .nm{font-size:.8rem;font-weight:600;padding:6px 10px 7px;border-top:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ersatz{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:10px 12px;text-align:left;background:linear-gradient(135deg,#f3f3f0,#ebebe6)}.ersatz b{font-size:.9rem;color:var(--ink)}.ersatz span{font-size:.74rem;color:var(--ink2);line-height:1.3}
+.sortfuss{max-width:760px;margin:18px auto 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sortfuss .hinweis{font-size:.85rem;color:var(--muted)}
+/* Infos unter dem Test */
+.info{max-width:1080px;margin:0 auto}
+.section{padding:36px 0 8px;border-top:1px solid var(--line);margin-top:44px}
+.section h2{font-size:1.45rem;letter-spacing:-.015em;margin:6px 0 20px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.step b{display:flex;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;align-items:center;justify-content:center;font-size:.9rem;margin-bottom:12px}
+.step p{margin:0;color:var(--ink2)}
+.types{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
+.tcard:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.tcard .th{aspect-ratio:4/3;background:#f1f1ee;overflow:hidden}
+.tcard .th img{width:100%;height:100%;object-fit:cover;display:block}
+.tcard div.t{padding:12px 14px;font-weight:600;font-size:.95rem}
+.tcard div.t small{display:block;font-weight:400;color:var(--muted);font-size:.8rem;margin-top:2px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:12px;color:var(--muted);font-size:.85rem}
+.facts span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent);margin-right:7px;vertical-align:middle}
+/* Ergebnis */
+.erg{max-width:880px;margin:0 auto;padding-top:32px}
+.ergkopf{display:grid;grid-template-columns:280px 1fr;gap:28px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
+.ergkopf .mask{border-radius:12px;overflow:hidden;background:#f3f3f0;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.ergkopf .mask img{width:100%;height:100%;object-fit:contain}
+.ergkopf h1{font-size:clamp(1.7rem,3.6vw,2.4rem);letter-spacing:-.02em;margin:6px 0 10px;line-height:1.1}
+.ergkopf p{color:var(--ink2);margin:0 0 14px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:.93rem;margin:0}
+.kv dt{color:var(--muted)}.kv dd{margin:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.panel h2{font-size:1rem;margin:0 0 12px}
+.ax{margin:12px 0}
+.ax .l{display:flex;justify-content:space-between;font-size:.92rem}
+.ax .l b{font-weight:600}
+.ax .b{height:8px;background:#ececE8;border-radius:4px;overflow:hidden;margin-top:6px}
+.ax .b i{display:block;height:8px;background:var(--accent);border-radius:4px}
+.ax .zwei{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted);margin-top:4px}
+.meme .ersatz b{display:none}.meme .ersatz span{font-size:.8rem}.top3 .ersatz,.tcard .ersatz{padding:6px}.top3 .ersatz span{display:none}.top3 .ersatz b{font-size:.62rem;line-height:1.2}
+.hinweis-klein{font-size:.82rem;color:var(--muted);margin-top:14px}
+.top3{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.top3 li{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center}
+.top3 .th{width:56px;height:56px;border-radius:8px;overflow:hidden;background:#f1f1ee;border:1px solid var(--line)}
+.top3 .th img{width:100%;height:100%;object-fit:cover}
+.top3 small{display:block;color:var(--muted)}
+.vergleich{text-align:center}
+.vergleich .zahl{font-size:2.6rem;font-weight:800;letter-spacing:-.02em;color:var(--accent);line-height:1.1;margin:6px 0}
+.share{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.msg{min-height:1.3em;color:var(--ok);font-size:.9rem;margin-top:8px}
+.rangliste{columns:2;padding-left:22px;margin:8px 0 0;font-size:.9rem}
+.rangliste li{break-inside:avoid;margin:3px 0}
+details.panel summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);background:var(--surface);margin-top:40px}
+footer .in{max-width:1080px;margin:0 auto;padding:24px 20px;font-size:.8rem;color:var(--muted);line-height:1.6}
+footer a{color:var(--ink2)}
+@media (max-width:820px){
+  .steps{grid-template-columns:1fr}.types{grid-template-columns:repeat(2,1fr)}
+  .ergkopf{grid-template-columns:1fr}.ergkopf .mask{max-width:320px;margin:0 auto;width:100%}
+  .grid2{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .main{padding:0 12px 40px}.board{gap:8px}.col{padding:8px;border-radius:12px}.col h2{font-size:.7rem;margin-bottom:8px}
+  .meme .nm{font-size:.72rem;padding:5px 7px}.sortkopf{padding:20px 0 14px}.btn{padding:12px 18px}
+  .feld{height:122px}
+  .sortkopf h1{font-size:1.45rem}.sortkopf p{font-size:.92rem}
+  .sortfuss{position:sticky;bottom:0;z-index:15;background:rgba(246,246,244,.96);backdrop-filter:blur(6px);margin:12px -12px 0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+}
+</style>
+<script data-goatcounter="https://schrauberbits.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="bar"><div class="in"><a class="logo" href="./"><i>16</i><span>Meme-Test · 16 Typen</span></a><button class="lang" id="langBtn" type="button">English</button></div></header>
+<main class="main">
+
+  <section id="s-sort">
+    <div class="sortkopf">
+      <div class="eyebrow" id="t-eyebrow">Persönlichkeitstest mit 16 Typen</div>
+      <h1 id="t-h1">Welches Meme beschreibt dich am besten?</h1>
+      <p id="t-sub">Ordne in 10 Runden je 4 Memes – Platz 1 passt am besten zu dir. Daraus ergibt sich dein Vier-Buchstaben-Typ.</p>
+    </div>
+    <div class="banner hide" id="vsBanner"></div>
+    <div class="progress"><span id="seiteTxt">Runde 1 von 10</span><span class="b"><i id="prog" style="width:0"></i></span></div>
+    <div class="board">
+      <div class="col pool" id="pool"><h2><span id="t-pool">Memes</span></h2><div class="liste" id="poolListe"></div></div>
+      <div class="col ziel" id="ziel"><h2><span id="t-ziel">Beschreibt mich</span></h2><div class="liste" id="zielListe"></div></div>
+    </div>
+    <noscript><div class="banner">Der Test braucht JavaScript. Die Typen findest du weiter unten als einzelne Seiten.</div></noscript>
+    <div class="sortfuss"><button class="link hide" id="resetBtn" type="button"></button><span class="hinweis" id="t-hint">Antippen oder nach rechts ziehen</span><button class="btn acc" id="weiterBtn" type="button" disabled>Weiter</button></div>
+    <div class="facts" id="t-facts"><span>Ohne Anmeldung</span><span>Kostenlos</span><span>Etwa 4 Minuten</span><span>Deine Auswahl bleibt auf deinem Gerät</span></div>
+  </section>
+
+  <section id="s-erg" class="hide">
+    <div class="erg">
+      <div class="ergkopf">
+        <div class="mask" id="ergMeme"></div>
+        <div>
+          <div class="eyebrow" id="t-dein"></div>
+          <h1 id="ergName"></h1>
+          <p id="ergText"></p>
+          <dl class="kv"><dt id="t-plus"></dt><dd id="ergPlus"></dd><dt id="t-acht"></dt><dd id="ergAcht"></dd></dl>
+          <div class="share">
+            <button class="btn acc" id="storyBtn" type="button"></button>
+            <button class="btn" id="vsBtn" type="button"></button>
+            <button class="btn ghost" id="kopierBtn" type="button"></button>
+          </div>
+          <div class="msg" id="msg" role="status"></div>
+        </div>
+      </div>
+      <div class="panel vergleich hide" id="vergleich" style="margin-top:16px"></div>
+      <div class="grid2">
+        <div class="panel"><h2 id="t-achsen"></h2><div id="achsen"></div></div>
+        <div class="panel"><h2 id="t-warum"></h2><ol class="top3" id="warum"></ol></div>
+      </div>
+      <details class="panel" style="margin-top:16px"><summary id="t-rang"></summary><ol class="rangliste" id="rangliste"></ol></details>
+      <div style="text-align:center;margin-top:10px"><button class="link" id="nochmalBtn" type="button"></button></div>
+    </div>
+  </section>
+
+  <div class="info" id="info">
+    <div class="section"><div class="eyebrow" id="t-howE">Ablauf</div><h2 id="t-howT">So funktioniert der Test</h2><div class="steps" id="t-how"><div class="step"><b>1</b><p>In jeder der 10 Runden siehst du links 4 bekannte Memes.</p></div><div class="step"><b>2</b><p>Ordne sie rechts danach, wie gut sie dich beschreiben – Platz 1 passt am besten.</p></div><div class="step"><b>3</b><p>Aus allen Rangfolgen ergeben sich deine vier Buchstaben – E/I, S/N, T/F, J/P – und einer von 16 Typen.</p></div></div></div>
+    <div class="section"><div class="eyebrow" id="t-typenE">Ergebnisse</div><h2 id="t-typenT">Die 16 Persönlichkeitstypen</h2><div class="types" id="t-typen"><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/intj/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/One-Does-Not-Simply.jpg" data-q="" alt="One Does Not Simply" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;One Does Not Simply&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">INTJ · Der Schachspieler<small>One Does Not Simply</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/intp/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Ancient-Aliens.jpg" data-q="" alt="Ancient Aliens" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Ancient Aliens&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">INTP · Der Tüftler<small>Ancient Aliens</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/entj/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Batman-Slapping-Robin.jpg" data-q="" alt="Batman Slapping Robin" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Batman Slapping Robin&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ENTJ · Der Macher<small>Batman Slapping Robin</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/entp/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Change-My-Mind.jpg" data-q="" alt="Change My Mind" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Change My Mind&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ENTP · Der Provokateur<small>Change My Mind</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/infj/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/5c7lwq.png" data-q="" alt="Anakin &amp; Padmé" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Anakin &amp;amp; Padmé&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">INFJ · Der Seelenleser<small>Anakin &amp; Padmé</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/infp/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Hide-the-Pain-Harold.jpg" data-q="" alt="Hide the Pain Harold" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Hide the Pain Harold&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">INFP · Der Träumer<small>Hide the Pain Harold</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/enfj/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Oprah-You-Get-A.jpg" data-q="" alt="Oprah – You Get a Car" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Oprah – You Get a Car&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ENFJ · Der Mentor<small>Oprah – You Get a Car</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/enfp/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Shut-Up-And-Take-My-Money-Fry.jpg" data-q="" alt="Shut Up and Take My Money" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Shut Up and Take My Money&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ENFP · Der Funkenschläger<small>Shut Up and Take My Money</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/istj/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Drake-Hotline-Bling.jpg" data-q="" alt="Drake Hotline Bling" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Drake Hotline Bling&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ISTJ · Der Verlässliche<small>Drake Hotline Bling</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/isfj/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Tuxedo-Winnie-The-Pooh.png" data-q="" alt="Tuxedo Winnie the Pooh" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Tuxedo Winnie the Pooh&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ISFJ · Der Kümmerer<small>Tuxedo Winnie the Pooh</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/estj/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Mocking-Spongebob.jpg" data-q="" alt="Mocking SpongeBob" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Mocking SpongeBob&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ESTJ · Der Organisator<small>Mocking SpongeBob</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/esfj/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Leonardo-Dicaprio-Cheers.jpg" data-q="" alt="Leonardo DiCaprio Cheers" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Leonardo DiCaprio Cheers&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ESFJ · Der Gastgeber<small>Leonardo DiCaprio Cheers</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/istp/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Roll-Safe-Think-About-It.jpg" data-q="" alt="Roll Safe" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Roll Safe&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ISTP · Der Bastler<small>Roll Safe</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/isfp/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/But-Thats-None-Of-My-Business.jpg" data-q="" alt="Kermit – None of My Business" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Kermit – None of My Business&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ISFP · Der Ästhet<small>Kermit – None of My Business</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/estp/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Distracted-Boyfriend.jpg" data-q="https://i.imgflip.com/1ur9b0.jpg" alt="Distracted Boyfriend" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Distracted Boyfriend&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ESTP · Der Draufgänger<small>Distracted Boyfriend</small></div></a><a class="tcard" href="https://schrauberbits.github.io/meme-mbti/typ/esfp/"><div class="th"><img src="https://schrauberbits.github.io/meme-typ/bilder/Surprised-Pikachu.jpg" data-q="" alt="Surprised Pikachu" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-fit:cover" onerror="var q=(this.dataset.q||'').split('|').filter(Boolean);if(q.length){this.dataset.q=q.slice(1).join('|');this.src=q[0];}else{this.outerHTML='&lt;div class=ersatz&gt;&lt;b&gt;Surprised Pikachu&lt;/b&gt;&lt;/div&gt;';}"></div><div class="t">ESFP · Der Stimmungsmacher<small>Surprised Pikachu</small></div></a></div></div>
+  </div>
+</main>
+<footer><div class="in" id="fuss">Ein Spaßtest mit Memes, kein wissenschaftlich geprüfter Persönlichkeitstest. Angelehnt an die Typologie nach Myers und Briggs (E/I, S/N, T/F, J/P) mit eigenen Typnamen. Kein offizieller MBTI®-Test; MBTI ist eine Marke der Myers-Briggs Company.<br>Meme-Vorlagen © ihre jeweiligen Urheber und Rechteinhaber; Vorlagen über <a href="https://imgflip.com/memetemplates">imgflip.com</a>. Kostenlos, ohne Anmeldung, ohne Werbung; deine Reihenfolge bleibt auf deinem Gerät (nur im Link, wenn du teilst). Aufrufe werden anonym und ohne Cookies gezählt (GoatCounter). Ein Hobbyprojekt, mit KI-Hilfe erstellt; der Test selbst nutzt keine KI.<br>Auch als: <a href="https://schrauberbits.github.io/meme-bigfive/">Big Five</a> · <a href="https://schrauberbits.github.io/meme-enneagramm/">Enneagramm</a> · <a href="https://schrauberbits.github.io/meme-typ/">Humor-Typ</a></div></footer>
+<script>
+const D={"system": "mbti", "basis": "https://schrauberbits.github.io/meme-mbti/", "bilder_basis": "https://schrauberbits.github.io/meme-typ/bilder/", "memes": [{"id": "this-is-fine", "name": "This Is Fine", "quelle": "https://imgflip.com/meme/This-Is-Fine", "img": "https://i.imgflip.com/wxica.jpg", "w": {"N": -1, "O": -0.5}, "de": "Hund sitzt im brennenden Zimmer und sagt: Alles in Ordnung.", "en": "A dog sits in a burning room and says: this is fine.", "direkt": "https://imgflip.com/s/meme/This-Is-Fine.jpg", "datei": "This-Is-Fine.jpg"}, {"id": "distracted-boyfriend", "name": "Distracted Boyfriend", "quelle": "https://imgflip.com/meme/Distracted-Boyfriend", "img": "https://i.imgflip.com/1ur9b0.jpg", "w": {"C": -1, "O": 0.5}, "de": "Mann dreht sich nach etwas Neuem um, die Begleitung ist empört.", "en": "A man turns to look at something new while his partner is outraged.", "direkt": "https://imgflip.com/s/meme/Distracted-Boyfriend.jpg", "datei": "Distracted-Boyfriend.jpg"}, {"id": "fry-take-my-money", "name": "Shut Up and Take My Money", "quelle": "https://imgflip.com/meme/Shut-Up-And-Take-My-Money-Fry", "img": "", "w": {"E": 1, "C": -0.5}, "de": "Fry hält begeistert Geldscheine hoch: Nehmt einfach mein Geld!", "en": "Fry eagerly waves cash: shut up and take my money!", "direkt": "https://imgflip.com/s/meme/Shut-Up-And-Take-My-Money-Fry.jpg", "datei": "Shut-Up-And-Take-My-Money-Fry.jpg"}, {"id": "grumpy-cat", "name": "Grumpy Cat", "quelle": "https://imgflip.com/meme/Grumpy-Cat", "img": "https://imgflip.com/s/meme/Grumpy-Cat.jpg", "w": {"E": -1, "O": -0.5}, "de": "Mürrische Katze, die von nichts begeistert ist.", "en": "A grumpy cat that is unimpressed by everything.", "direkt": "https://imgflip.com/s/meme/Grumpy-Cat.jpg", "datei": "Grumpy-Cat.jpg"}, {"id": "leonardo-cheers", "name": "Leonardo DiCaprio Cheers", "quelle": "https://imgflip.com/meme/Leonardo-Dicaprio-Cheers", "img": "", "w": {"E": 1, "A": 0.5}, "de": "Gastgeber hebt lächelnd das Glas auf die Runde.", "en": "A host smiles and raises his glass to everyone.", "direkt": "https://imgflip.com/s/meme/Leonardo-Dicaprio-Cheers.jpg", "datei": "Leonardo-Dicaprio-Cheers.jpg"}, {"id": "woman-yelling-cat", "name": "Woman Yelling at Cat", "quelle": "https://imgflip.com/meme/Woman-Yelling-At-Cat", "img": "", "w": {"N": 1, "A": -0.5}, "de": "Aufgebrachter Vorwurf links, ungerührte Katze am Tisch rechts.", "en": "An upset accusation on the left, an unbothered cat at the table on the right.", "direkt": "https://imgflip.com/s/meme/Woman-Yelling-At-Cat.jpg", "datei": "Woman-Yelling-At-Cat.jpg"}, {"id": "change-my-mind", "name": "Change My Mind", "quelle": "https://imgflip.com/meme/Change-My-Mind", "img": "", "w": {"O": 1, "A": -0.5}, "de": "Mann am Tisch mit Schild: These aufgestellt – überzeugt mich vom Gegenteil.", "en": "A man at a table with a sign: here is my claim – change my mind.", "direkt": "https://imgflip.com/s/meme/Change-My-Mind.jpg", "datei": "Change-My-Mind.jpg"}, {"id": "drake", "name": "Drake Hotline Bling", "quelle": "https://imgflip.com/meme/Drake-Hotline-Bling", "img": "", "w": {"O": -1, "C": 0.5}, "de": "Oben abwinken, unten zufrieden zeigen: klare Vorlieben.", "en": "Waving one thing away, happily pointing at the other: clear preferences.", "direkt": "https://imgflip.com/s/meme/Drake-Hotline-Bling.jpg", "datei": "Drake-Hotline-Bling.jpg"}, {"id": "oprah", "name": "Oprah – You Get a Car", "quelle": "https://imgflip.com/meme/Oprah-You-Get-A", "img": "", "w": {"A": 1, "E": 0.5}, "de": "Moderatorin verteilt begeistert Geschenke an alle.", "en": "A TV host enthusiastically hands out gifts to everyone.", "direkt": "https://imgflip.com/s/meme/Oprah-You-Get-A.jpg", "datei": "Oprah-You-Get-A.jpg"}, {"id": "mocking-spongebob", "name": "Mocking SpongeBob", "quelle": "https://imgflip.com/meme/Mocking-Spongebob", "img": "", "w": {"A": -1, "E": 0.5}, "de": "SpongeBob äfft eine Aussage spöttisch nach.", "en": "SpongeBob mockingly repeats what someone said.", "direkt": "https://imgflip.com/s/meme/Mocking-Spongebob.jpg", "datei": "Mocking-Spongebob.jpg"}, {"id": "surprised-pikachu", "name": "Surprised Pikachu", "quelle": "https://imgflip.com/meme/Surprised-Pikachu", "img": "", "w": {"C": -1, "N": 0.5}, "de": "Pikachu ist überrascht von einer absehbaren Folge.", "en": "Pikachu is shocked by an entirely predictable outcome.", "direkt": "https://imgflip.com/s/meme/Surprised-Pikachu.jpg", "datei": "Surprised-Pikachu.jpg"}, {"id": "anakin-padme", "name": "Anakin & Padmé", "quelle": "https://imgflip.com/meme/322841258/Anakin-Padme-4-Panel", "img": "", "w": {"N": 1, "E": -0.5}, "de": "Sie fragt nach: … zum Guten, oder? Er schweigt.", "en": "She asks: … for the better, right? He stays silent.", "direkt": "https://i.imgflip.com/5c7lwq.png", "datei": "5c7lwq.png"}, {"id": "kermit-tea", "name": "Kermit – None of My Business", "quelle": "https://imgflip.com/meme/But-Thats-None-Of-My-Business", "img": "", "w": {"E": -1, "N": -0.5}, "de": "Kermit nippt am Tee und hält sich raus.", "en": "Kermit sips his tea and stays out of it.", "direkt": "https://imgflip.com/s/meme/But-Thats-None-Of-My-Business.jpg", "datei": "But-Thats-None-Of-My-Business.jpg"}, {"id": "roll-safe", "name": "Roll Safe", "quelle": "https://imgflip.com/meme/Roll-Safe-Think-About-It", "img": "", "w": {"N": -1, "O": 0.5}, "de": "Tippt sich an die Schläfe: entspannt einen cleveren Ausweg gefunden.", "en": "Taps his temple: calmly found a clever way out.", "direkt": "https://imgflip.com/s/meme/Roll-Safe-Think-About-It.jpg", "datei": "Roll-Safe-Think-About-It.jpg"}, {"id": "ancient-aliens", "name": "Ancient Aliens", "quelle": "https://imgflip.com/meme/Ancient-Aliens", "img": "", "w": {"O": 1, "C": -0.5}, "de": "Wilde Theorie mit großer Geste: Außerirdische!", "en": "A wild theory with a big gesture: aliens!", "direkt": "https://imgflip.com/s/meme/Ancient-Aliens.jpg", "datei": "Ancient-Aliens.jpg"}, {"id": "old-man-cloud", "name": "Old Man Yells at Cloud", "quelle": "https://imgflip.com/meme/54522231/Old-man-yells-at-cloud", "img": "", "w": {"O": -1, "N": 0.5}, "de": "Alter Mann schimpft auf eine Wolke: früher war alles besser.", "en": "An old man yells at a cloud: things were better in the old days.", "direkt": "https://i.imgflip.com/wglmf.jpg", "datei": "wglmf.jpg"}, {"id": "hide-the-pain-harold", "name": "Hide the Pain Harold", "quelle": "https://imgflip.com/meme/Hide-the-Pain-Harold", "img": "", "w": {"A": 1, "E": -0.5}, "de": "Freundliches Lächeln, obwohl es innen gerade wehtut.", "en": "A friendly smile while it quietly hurts inside.", "direkt": "https://imgflip.com/s/meme/Hide-the-Pain-Harold.jpg", "datei": "Hide-the-Pain-Harold.jpg"}, {"id": "batman-slapping-robin", "name": "Batman Slapping Robin", "quelle": "https://imgflip.com/meme/Batman-Slapping-Robin", "img": "", "w": {"A": -1, "C": 0.5}, "de": "Batman unterbricht Robin mit einer Ohrfeige: Schluss damit!", "en": "Batman cuts Robin off with a slap: enough!", "direkt": "https://imgflip.com/s/meme/Batman-Slapping-Robin.jpg", "datei": "Batman-Slapping-Robin.jpg"}, {"id": "tuxedo-pooh", "name": "Tuxedo Winnie the Pooh", "quelle": "https://imgflip.com/meme/Tuxedo-Winnie-The-Pooh", "img": "", "w": {"C": 1, "A": 0.5}, "de": "Pooh im Alltagslook und im Frack: die gepflegte Variante.", "en": "Pooh casual and in a tuxedo: the refined version.", "direkt": "https://imgflip.com/s/meme/Tuxedo-Winnie-The-Pooh.png", "datei": "Tuxedo-Winnie-The-Pooh.png"}, {"id": "one-does-not-simply", "name": "One Does Not Simply", "quelle": "https://imgflip.com/meme/One-Does-Not-Simply", "img": "", "w": {"C": 1, "N": -0.5}, "de": "Ernste Warnung: Man geht nicht einfach so …", "en": "A serious warning: one does not simply …", "direkt": "https://imgflip.com/s/meme/One-Does-Not-Simply.jpg", "datei": "One-Does-Not-Simply.jpg"}, {"id": "spongebob-imagination", "name": "SpongeBob Imagination", "quelle": "https://imgflip.com/meme/Imagination-Spongebob", "img": "", "w": {"O": 1, "E": 0.5}, "de": "SpongeBob formt mit den Händen einen Regenbogen: Fantasie!", "en": "SpongeBob makes a rainbow with his hands: imagination!", "direkt": "https://imgflip.com/s/meme/Imagination-Spongebob.jpg", "datei": "Imagination-Spongebob.jpg"}, {"id": "grandma-internet", "name": "Grandma Finds the Internet", "quelle": "https://imgflip.com/meme/Grandma-Finds-The-Internet", "img": "", "w": {"O": -1, "A": 0.5}, "de": "Oma sitzt staunend und etwas ratlos vor dem Computer.", "en": "Grandma sits in front of the computer, amazed and a bit lost.", "direkt": "https://imgflip.com/s/meme/Grandma-Finds-The-Internet.jpg", "datei": "Grandma-Finds-The-Internet.jpg"}, {"id": "waiting-skeleton", "name": "Waiting Skeleton", "quelle": "https://imgflip.com/meme/Waiting-Skeleton", "img": "https://imgflip.com/s/meme/Waiting-Skeleton.jpg", "w": {"C": 1, "E": -0.5}, "de": "Skelett auf der Bank: wartet seit Ewigkeiten, pünktlich wie immer.", "en": "A skeleton on a bench: waiting forever, punctual as always.", "direkt": "https://imgflip.com/s/meme/Waiting-Skeleton.jpg", "datei": "Waiting-Skeleton.jpg"}, {"id": "left-exit-12", "name": "Left Exit 12 Off Ramp", "quelle": "https://imgflip.com/meme/Left-Exit-12-Off-Ramp", "img": "https://imgflip.com/s/meme/Left-Exit-12-Off-Ramp.jpg", "w": {"C": -1, "O": 0.5}, "de": "Auto reißt in letzter Sekunde das Steuer zur Ausfahrt herum.", "en": "A car swerves to the exit at the last second.", "direkt": "https://imgflip.com/s/meme/Left-Exit-12-Off-Ramp.jpg", "datei": "Left-Exit-12-Off-Ramp.jpg"}, {"id": "most-interesting-man", "name": "The Most Interesting Man in the World", "quelle": "https://imgflip.com/meme/The-Most-Interesting-Man-In-The-World", "img": "", "w": {"E": 1, "N": -0.5}, "de": "Weltmann mit Bart: Ich trinke nicht immer, aber wenn …", "en": "A worldly man with a beard: I don't always … but when I do …", "direkt": "https://imgflip.com/s/meme/The-Most-Interesting-Man-In-The-World.jpg", "datei": "The-Most-Interesting-Man-In-The-World.jpg"}, {"id": "ight-imma-head-out", "name": "SpongeBob – Ight Imma Head Out", "quelle": "https://imgflip.com/meme/Spongebob-Ight-Imma-Head-Out", "img": "", "w": {"E": -1, "C": -0.5}, "de": "SpongeBob steht auf und geht: Okay, ich bin dann mal weg.", "en": "SpongeBob gets up and leaves: ight, imma head out.", "direkt": "https://imgflip.com/s/meme/Spongebob-Ight-Imma-Head-Out.jpg", "datei": "Spongebob-Ight-Imma-Head-Out.jpg"}, {"id": "picard-facepalm", "name": "Picard Facepalm", "quelle": "https://imgflip.com/meme/Captain-Picard-Facepalm", "img": "", "w": {"A": -1, "C": 0.5}, "de": "Captain Picard schlägt die Hand vors Gesicht: Ernsthaft?", "en": "Captain Picard puts his face in his hand: seriously?", "direkt": "https://imgflip.com/s/meme/Captain-Picard-Facepalm.jpg", "datei": "Captain-Picard-Facepalm.jpg"}, {"id": "panik-kalm-panik", "name": "Panik Kalm Panik", "quelle": "https://imgflip.com/meme/Panik-Kalm-Panik", "img": "https://imgflip.com/s/meme/Panik-Kalm-Panik.png", "w": {"N": 1, "O": 0.5}, "de": "Panik – Ruhe – Panik: das Gefühlskarussell in drei Bildern.", "en": "Panic – calm – panic: the emotional rollercoaster in three panels.", "direkt": "https://imgflip.com/s/meme/Panik-Kalm-Panik.png", "datei": "Panik-Kalm-Panik.png"}, {"id": "sleeping-shaq", "name": "Sleeping Shaq", "quelle": "https://imgflip.com/meme/Sleeping-Shaq", "img": "", "w": {"N": -1, "E": 0.5}, "de": "Shaq schläft seelenruhig – erst beim Wichtigen ist er hellwach.", "en": "Shaq sleeps peacefully – only wide awake for what matters.", "direkt": "https://imgflip.com/s/meme/Sleeping-Shaq.jpg", "datei": "Sleeping-Shaq.jpg"}], "typen": [{"id": "INTJ", "slug_de": "intj", "slug_en": "intj", "meme": "one-does-not-simply", "de": {"name": "Der Schachspieler", "text": "Du denkst drei Züge voraus, planst lieber allein und hast für fast alles eine Strategie. Wer dich unterschätzt, merkt es meist zu spät.", "plus": "Weitblick, Unabhängigkeit, klare Ziele", "achtung": "Andere sind keine Figuren auf deinem Brett"}, "en": {"name": "The Chess Player", "text": "You think three moves ahead, prefer planning alone and have a strategy for almost everything. Whoever underestimates you notices too late.", "plus": "Foresight, independence, clear goals", "achtung": "Other people are not pieces on your board"}}, {"id": "INTP", "slug_de": "intp", "slug_en": "intp", "meme": "ancient-aliens", "de": {"name": "Der Tüftler", "text": "Du zerlegst Gedanken gern in ihre Einzelteile und baust daraus neue Theorien. Ob sie je jemand braucht, ist zweitrangig – spannend sind sie allemal.", "plus": "Logik, Neugier, originelle Ideen", "achtung": "Eine Theorie ist noch keine Erledigung"}, "en": {"name": "The Tinkerer", "text": "You love taking ideas apart and building new theories from the pieces. Whether anyone needs them is secondary – they are fascinating either way.", "plus": "Logic, curiosity, original ideas", "achtung": "A theory is not yet a finished task"}}, {"id": "ENTJ", "slug_de": "entj", "slug_en": "entj", "meme": "batman-slapping-robin", "de": {"name": "Der Macher", "text": "Du übernimmst das Kommando, sobald etwas stockt. Ziele setzt du schnell, Ausreden lässt du nicht gelten – und am Ende steht ein Ergebnis.", "plus": "Entschlossenheit, Führung, Tempo", "achtung": "Nicht jede Unterbrechung ist ein Hindernis"}, "en": {"name": "The Doer", "text": "You take charge as soon as something stalls. You set goals fast, accept no excuses – and in the end there is a result.", "plus": "Decisiveness, leadership, pace", "achtung": "Not every interruption is an obstacle"}}, {"id": "ENTP", "slug_de": "entp", "slug_en": "entp", "meme": "change-my-mind", "de": {"name": "Der Provokateur", "text": "Du stellst Thesen auf, nur um zu sehen, wer dagegenhält. Diskussionen sind dein Sport – und aus dem Schlagabtausch entstehen oft die besten Ideen.", "plus": "Schlagfertigkeit, Ideenreichtum, Mut", "achtung": "Gewinnen ist nicht dasselbe wie recht haben"}, "en": {"name": "The Provocateur", "text": "You make bold claims just to see who pushes back. Debate is your sport – and the best ideas often come out of the exchange.", "plus": "Quick wit, inventiveness, courage", "achtung": "Winning is not the same as being right"}}, {"id": "INFJ", "slug_de": "infj", "slug_en": "infj", "meme": "anakin-padme", "de": {"name": "Der Seelenleser", "text": "Du spürst, was hinter Worten steckt, und merkst früh, wenn etwas nicht stimmt. Du willst verstehen – und die Welt ein Stück besser machen.", "plus": "Einfühlungsvermögen, Tiefe, Idealismus", "achtung": "Nicht jedes Schweigen ist ein schlechtes Zeichen"}, "en": {"name": "The Soul Reader", "text": "You sense what lies behind words and notice early when something is off. You want to understand – and make the world a bit better.", "plus": "Empathy, depth, idealism", "achtung": "Not every silence is a bad sign"}}, {"id": "INFP", "slug_de": "infp", "slug_en": "infp", "meme": "hide-the-pain-harold", "de": {"name": "Der Träumer", "text": "Innen tobt eine ganze Welt aus Gefühlen und Idealen, außen bleibst du freundlich und ruhig. Du bist treu, sanft und erstaunlich eigensinnig, wenn es um Werte geht.", "plus": "Mitgefühl, Kreativität, Werte", "achtung": "Gefühle dürfen auch nach außen"}, "en": {"name": "The Dreamer", "text": "Inside there is a whole world of feelings and ideals, outside you stay kind and calm. You are loyal, gentle and surprisingly stubborn about values.", "plus": "Compassion, creativity, values", "achtung": "Feelings are allowed to show"}}, {"id": "ENFJ", "slug_de": "enfj", "slug_en": "enfj", "meme": "oprah", "de": {"name": "Der Mentor", "text": "Du bringst Menschen zusammen und holst das Beste aus ihnen heraus. Andere zu fördern macht dich glücklicher als jeder eigene Erfolg.", "plus": "Begeisterung, Fürsorge, Überzeugungskraft", "achtung": "Du musst nicht jedem ein Auto schenken"}, "en": {"name": "The Mentor", "text": "You bring people together and bring out their best. Helping others grow makes you happier than any success of your own.", "plus": "Enthusiasm, care, persuasiveness", "achtung": "You don't have to give everyone a car"}}, {"id": "ENFP", "slug_de": "enfp", "slug_en": "enfp", "meme": "fry-take-my-money", "de": {"name": "Der Funkenschläger", "text": "Du begeisterst dich schneller als andere und steckst alle damit an. Neue Ideen, neue Menschen, neue Pläne – Hauptsache, es knistert.", "plus": "Begeisterung, Fantasie, Herzlichkeit", "achtung": "Nicht jede Idee braucht sofort dein Geld"}, "en": {"name": "The Spark", "text": "You get excited faster than others and it is contagious. New ideas, new people, new plans – as long as there is a spark.", "plus": "Enthusiasm, imagination, warmth", "achtung": "Not every idea needs your money right away"}}, {"id": "ISTJ", "slug_de": "istj", "slug_en": "istj", "meme": "drake", "de": {"name": "Der Verlässliche", "text": "Du hältst, was du versprichst, und erledigst Dinge gründlich. Bewährte Wege sind dir lieber als Experimente – darauf kann man bauen.", "plus": "Pflichtgefühl, Genauigkeit, Ausdauer", "achtung": "Ab und zu darf es auch die andere Option sein"}, "en": {"name": "The Reliable One", "text": "You keep your promises and do things thoroughly. Proven paths beat experiments – people can build on that.", "plus": "Sense of duty, precision, stamina", "achtung": "Now and then the other option is fine too"}}, {"id": "ISFJ", "slug_de": "isfj", "slug_en": "isfj", "meme": "tuxedo-pooh", "de": {"name": "Der Kümmerer", "text": "Du merkst dir, was anderen wichtig ist, und sorgst still dafür, dass es ihnen gut geht. Ordnung und Rücksicht sind für dich zwei Seiten derselben Sache.", "plus": "Fürsorge, Sorgfalt, Treue", "achtung": "Du darfst dich auch selbst verwöhnen"}, "en": {"name": "The Caretaker", "text": "You remember what matters to others and quietly make sure they are fine. Order and consideration are two sides of the same coin for you.", "plus": "Care, diligence, loyalty", "achtung": "You are allowed to treat yourself too"}}, {"id": "ESTJ", "slug_de": "estj", "slug_en": "estj", "meme": "mocking-spongebob", "de": {"name": "Der Organisator", "text": "Du bringst Struktur in jedes Chaos und sagst klar, wie es läuft. Unsinn erkennst du sofort – und kommentierst ihn auch.", "plus": "Klarheit, Organisationstalent, Durchsetzung", "achtung": "Spott ist kein Argument"}, "en": {"name": "The Organizer", "text": "You bring structure to any chaos and say clearly how things work. You spot nonsense instantly – and comment on it.", "plus": "Clarity, organizing talent, assertiveness", "achtung": "Mockery is not an argument"}}, {"id": "ESFJ", "slug_de": "esfj", "slug_en": "esfj", "meme": "leonardo-cheers", "de": {"name": "Der Gastgeber", "text": "Bei dir fühlt sich jeder willkommen. Du denkst an Geburtstage, hebst das Glas auf die anderen und hältst die Runde zusammen.", "plus": "Herzlichkeit, Zuverlässigkeit, Gemeinschaftssinn", "achtung": "Nicht jeder muss zufrieden sein"}, "en": {"name": "The Host", "text": "Everyone feels welcome with you. You remember birthdays, raise your glass to others and hold the group together.", "plus": "Warmth, reliability, community spirit", "achtung": "Not everyone has to be happy"}}, {"id": "ISTP", "slug_de": "istp", "slug_en": "istp", "meme": "roll-safe", "de": {"name": "Der Bastler", "text": "Du bleibst cool, schaust dir an, wie etwas funktioniert, und findest den praktischsten Ausweg. Viele Worte brauchst du dafür nicht.", "plus": "Gelassenheit, Geschick, Pragmatismus", "achtung": "Ein cleverer Trick ersetzt keinen Plan"}, "en": {"name": "The Fixer", "text": "You stay cool, look at how things work and find the most practical way out. You don't need many words for it.", "plus": "Composure, skill, pragmatism", "achtung": "A clever trick doesn't replace a plan"}}, {"id": "ISFP", "slug_de": "isfp", "slug_en": "isfp", "meme": "kermit-tea", "de": {"name": "Der Ästhet", "text": "Du lebst leise nach deinem eigenen Geschmack und mischst dich nicht ungefragt ein. Schönes, Echtes und Ruhiges sind dir wichtiger als Aufmerksamkeit.", "plus": "Gespür, Gelassenheit, Toleranz", "achtung": "Manchmal ist es doch deine Angelegenheit"}, "en": {"name": "The Aesthete", "text": "You quietly live by your own taste and don't interfere uninvited. Beautiful, genuine and calm things matter more to you than attention.", "plus": "Sensitivity, calm, tolerance", "achtung": "Sometimes it is your business after all"}}, {"id": "ESTP", "slug_de": "estp", "slug_en": "estp", "meme": "distracted-boyfriend", "de": {"name": "Der Draufgänger", "text": "Du handelst, während andere noch überlegen. Neues reizt dich sofort, Risiken nimmst du sportlich – Hauptsache, es passiert etwas.", "plus": "Mut, Tatkraft, Reaktionsschnelle", "achtung": "Das Neue ist nicht automatisch besser"}, "en": {"name": "The Daredevil", "text": "You act while others are still thinking. New things tempt you instantly, you take risks in stride – as long as something happens.", "plus": "Courage, drive, quick reactions", "achtung": "New is not automatically better"}}, {"id": "ESFP", "slug_de": "esfp", "slug_en": "esfp", "meme": "surprised-pikachu", "de": {"name": "Der Stimmungsmacher", "text": "Du bist im Hier und Jetzt zu Hause, bringst Leben in jede Runde und lässt dich von Plänen nicht bremsen. Was danach kommt, überrascht dich manchmal selbst.", "plus": "Lebensfreude, Spontaneität, Ausstrahlung", "achtung": "Manche Überraschung war absehbar"}, "en": {"name": "The Life of the Party", "text": "You are at home in the here and now, bring life to every group and won't be slowed down by plans. What comes next sometimes surprises even you.", "plus": "Joy of life, spontaneity, charisma", "achtung": "Some surprises were predictable"}}], "achsen": [{"id": "E", "quelle": "E", "hi": "E", "lo": "I", "de_hi": "Extravertiert", "de_lo": "Introvertiert", "en_hi": "Extraverted", "en_lo": "Introverted"}, {"id": "N", "quelle": "O", "hi": "N", "lo": "S", "de_hi": "Intuitiv", "de_lo": "Sensorisch", "en_hi": "Intuitive", "en_lo": "Sensing"}, {"id": "F", "quelle": "A", "hi": "F", "lo": "T", "de_hi": "Fühlend", "de_lo": "Denkend", "en_hi": "Feeling", "en_lo": "Thinking"}, {"id": "J", "quelle": "C", "hi": "J", "lo": "P", "de_hi": "Planend", "de_lo": "Wahrnehmend", "en_hi": "Judging", "en_lo": "Perceiving"}], "faktor": {}, "nurHaupt": true, "ui": {"de": {"marke": "Meme-Test · 16 Typen", "title": "Welcher der 16 Persönlichkeitstypen bist du? Der Meme-Test", "desc": "Ordne 20 bekannte Memes danach, wie gut sie dich beschreiben – heraus kommt dein Vier-Buchstaben-Typ (z. B. INFP oder ESTJ) nach dem Myers-Briggs-Modell. Kostenlos, ohne Anmeldung, etwa 4 Minuten.", "eyebrow": "Persönlichkeitstest mit 16 Typen", "h1": "Welches Meme beschreibt dich am besten?", "sub": "Ordne in 10 Runden je 4 Memes – Platz 1 passt am besten zu dir. Daraus ergibt sich dein Vier-Buchstaben-Typ.", "how3": "Aus allen Rangfolgen ergeben sich deine vier Buchstaben – E/I, S/N, T/F, J/P – und einer von 16 Typen.", "typenT": "Die 16 Persönlichkeitstypen", "dein": "Dein Persönlichkeitstyp", "achsenT": "Deine vier Buchstaben", "storyKopf": "MEIN PERSÖNLICHKEITSTYP", "seitenKopf": "Persönlichkeitstyp", "ogUnter": "20 Memes · 4 Buchstaben · 16 Typen", "modell": "Angelehnt an die Typologie nach Myers und Briggs (E/I, S/N, T/F, J/P) mit eigenen Typnamen. Kein offizieller MBTI®-Test; MBTI ist eine Marke der Myers-Briggs Company."}, "en": {"marke": "Meme test · 16 types", "title": "Which of the 16 personality types are you? The meme test", "desc": "Rank 20 well-known memes by how well they describe you – and get your four-letter type (like INFP or ESTJ) based on the Myers-Briggs model. Free, no sign-up, about 4 minutes.", "eyebrow": "Personality test with 16 types", "h1": "Which meme describes you best?", "sub": "Rank 4 memes in each of 10 rounds – spot 1 fits you best. The result is your four-letter type.", "how3": "All rankings add up to your four letters – E/I, S/N, T/F, J/P – and one of 16 types.", "typenT": "The 16 personality types", "dein": "Your personality type", "achsenT": "Your four letters", "storyKopf": "MY PERSONALITY TYPE", "seitenKopf": "Personality type", "ogUnter": "20 memes · 4 letters · 16 types", "modell": "Based on the Myers-Briggs typology (E/I, S/N, T/F, J/P) with our own type names. Not an official MBTI® test; MBTI is a trademark of the Myers-Briggs Company."}}};
+const START_LANG="de";
+const FUSS_DE="Ein Spaßtest mit Memes, kein wissenschaftlich geprüfter Persönlichkeitstest. Angelehnt an die Typologie nach Myers und Briggs (E/I, S/N, T/F, J/P) mit eigenen Typnamen. Kein offizieller MBTI®-Test; MBTI ist eine Marke der Myers-Briggs Company.<br>Meme-Vorlagen © ihre jeweiligen Urheber und Rechteinhaber; Vorlagen über <a href=\"https://imgflip.com/memetemplates\">imgflip.com</a>. Kostenlos, ohne Anmeldung, ohne Werbung; deine Reihenfolge bleibt auf deinem Gerät (nur im Link, wenn du teilst). Aufrufe werden anonym und ohne Cookies gezählt (GoatCounter). Ein Hobbyprojekt, mit KI-Hilfe erstellt; der Test selbst nutzt keine KI.<br>Auch als: <a href=\"https://schrauberbits.github.io/meme-bigfive/\">Big Five</a> · <a href=\"https://schrauberbits.github.io/meme-enneagramm/\">Enneagramm</a> · <a href=\"https://schrauberbits.github.io/meme-typ/\">Humor-Typ</a>";
+const FUSS_EN="A fun test with memes, not a scientifically validated personality test. Based on the Myers-Briggs typology (E/I, S/N, T/F, J/P) with our own type names. Not an official MBTI® test; MBTI is a trademark of the Myers-Briggs Company.<br>Meme templates © their respective creators and rights holders; templates via <a href=\"https://imgflip.com/memetemplates\">imgflip.com</a>. Free, no sign-up, no ads; your ranking stays on your device (only in the link if you share). Visits are counted anonymously without cookies (GoatCounter). A hobby project made with AI help; the test itself uses no AI.<br>Also available as: <a href=\"https://schrauberbits.github.io/meme-bigfive/\">Big Five</a> · <a href=\"https://schrauberbits.github.io/meme-enneagramm/\">Enneagramm</a> · <a href=\"https://schrauberbits.github.io/meme-typ/\">Humor-Typ</a>";
+// ===== Gemeinsame Rechnung (wird in die Seite eingebettet und von sim.js getestet) =====
+const MERKMALE=['O','C','E','A','N'];
+function mischen(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+// 10 Runden à 4: jedes Meme genau zweimal, kein Paar zweimal in einer Gruppe, kein Meme in zwei Runden hintereinander
+function rundenPlan(idx){
+  const n=idx.length,G=n/4;
+  for(let t=0;t<20000;t++){
+    const a=mischen(idx),b=mischen(idx),g=[];
+    for(let k=0;k<G;k++)g.push(a.slice(k*4,k*4+4));
+    for(let k=0;k<G;k++)g.push(b.slice(k*4,k*4+4));
+    const paare=new Set();let ok=true;
+    for(const r of g){for(let x=0;x<4&&ok;x++)for(let y=x+1;y<4;y++){const k=Math.min(r[x],r[y])+'-'+Math.max(r[x],r[y]);if(paare.has(k)){ok=false;break;}paare.add(k);}if(!ok)break;}
+    if(!ok)continue;
+    for(let s=0;s<200;s++){const o=mischen(g);let gut=true;for(let k=1;k<o.length;k++)if(o[k].some(i=>o[k-1].includes(i))){gut=false;break;}if(gut)return o;}
+  }
+  throw new Error('kein Rundenplan');
+}
+// Hauptrichtung eines Memes, z. B. "E+"
+function pol(m){let k='O',v=0;for(const [a,b] of Object.entries(m.w))if(Math.abs(b)>Math.abs(v)){k=a;v=b;}return k+(v>0?'+':'-');}
+// Aus dem Pool je Richtung 2 Memes ziehen (10 Richtungen × 2 = 20)
+function ziehen(D){
+  const nach={};D.memes.forEach((m,i)=>{(nach[pol(m)]=nach[pol(m)]||[]).push(i);});
+  return Object.keys(nach).sort().flatMap(k=>mischen(nach[k]).slice(0,2));
+}
+// p[i] = Summe der zwei Platzpunkte (0–6), null = in diesem Test nicht gezeigt. z je Merkmal zwischen −1,5 und +1,5
+function zWerte(D,p){
+  const z={},nur=D.nurHaupt;
+  MERKMALE.forEach(k=>{let s=0,w=0;D.memes.forEach((m,i)=>{if(p[i]===null||p[i]===undefined)return;let g=m.w[k]||0;if(nur&&pol(m)[0]!==k)g=0;s+=g*(p[i]/2-1.5);w+=Math.abs(g);});z[k]=w?s/w:0;});
+  return z;
+}
+const begrenzt=x=>Math.max(-1,Math.min(1,x));
+const prozentVon=(z,S)=>Math.round(50+50*begrenzt(z/(S||1)));
+function enneaWerte(D,z){const f=D.faktor||{};return D.typen.map(t=>{const v=MERKMALE.map(k=>t.p[k]||0);const n=Math.hypot(...v)||1;return {t,s:MERKMALE.reduce((s,k,i)=>s+z[k]*v[i],0)/n*(f[t.id]||1)};}).sort((a,b)=>b.s-a.s);}
+function typVon(D,z,p){
+  const f=D.faktor||{};
+  if(D.system==='bigfive'){
+    let best=null,bw=-1;
+    D.achsen.forEach(a=>{const v=Math.abs(z[a.id])*(f[a.id]||1);if(v>bw+1e-12){bw=v;best=a.id+(z[a.id]>0||(z[a.id]===0&&gleichstand(p,a.id))?'+':'-');}});
+    return D.typen.find(t=>t.id===best);
+  }
+  if(D.system==='mbti'){
+    const id=D.achsen.map(a=>{const v=z[a.quelle];return v>0||(v===0&&gleichstand(p,a.id))?a.hi:a.lo;}).join('');
+    return D.typen.find(t=>t.id===id);
+  }
+  return enneaWerte(D,z)[0].t;
+}
+// Gleichstand: aus dem Ergebnis selbst entschieden (gleiches Ergebnis → gleicher Typ), ohne Seite zu bevorzugen
+function gleichstand(p,key){let h=key.charCodeAt(0);for(let i=0;i<p.length;i++)h=(h*31+(p[i]===null?9:p[i])*7+i)%1000003;return h%2===0;}
+// Richtung des Typs je Merkmal (für „Darauf beruht dein Ergebnis“)
+function typRichtung(D,ty){
+  const r={O:0,C:0,E:0,A:0,N:0};
+  if(D.system==='bigfive'){r[ty.id[0]]=ty.id[1]==='+'?1:-1;}
+  else if(D.system==='mbti'){D.achsen.forEach((a,k)=>{r[a.quelle]=ty.id[k]===a.hi?1:-1;});}
+  else MERKMALE.forEach(k=>r[k]=ty.p[k]||0);
+  return r;
+}
+
+// ================= Texte =================
+const U=D.ui;
+const T={
+ de:{facts:["Ohne Anmeldung","Kostenlos","Etwa 4 Minuten","Deine Auswahl bleibt auf deinem Gerät"],
+  howE:"Ablauf",howT:"So funktioniert der Test",how:["In jeder der 10 Runden siehst du links 4 bekannte Memes.","Ordne sie rechts danach, wie gut sie dich beschreiben – Platz 1 passt am besten.",U.de.how3],
+  typenE:"Ergebnisse",seite:(n)=>"Runde "+n+" von 10",hint:"Antippen oder nach rechts ziehen",
+  pool:"Memes",ziel:"Beschreibt mich",platz:["Am besten","Platz 2","Platz 3","Am wenigsten"],weiter:"Weiter",fertig:"Ergebnis anzeigen",reset:"Zurücksetzen",
+  warum:"Darauf beruht dein Ergebnis",plus:"Stärke",acht:"Vorsicht",story:"Story-Bild teilen",vs:"Freunde vergleichen lassen",kopier:"Link kopieren",rang:"Deine vollständige Rangfolge",nochmal:"Test neu starten",
+  vsBanner:(n)=>"Jemand hat dir sein Ergebnis geschickt: <strong>"+n+"</strong>. Mach den Test und sieh, wie ähnlich ihr euch seid.",
+  vsT:"So ähnlich seid ihr euch",vsBeide:"Beschreibt euch beide:",vsStreit:"Hier seid ihr verschieden:",vsFreund:"Dein Gegenüber ist",
+  shareText:(n)=>"Ich bin "+n+". Und du?",vsText:(n)=>"Ich bin "+n+". Mach den Meme-Test – wie ähnlich sind wir uns?",
+  kopiert:"Link kopiert.",kopierFehl:"Kopieren nicht möglich – Link gedrückt halten:",geladen:"Bild gespeichert – jetzt in deiner Story posten.",
+  storyFuss:"Welcher Typ bist du?",lang:"English",gewinner:"zweimal weit oben",modellHinweis:"Ein Spaßtest mit Memes, kein wissenschaftlich geprüfter Persönlichkeitstest. ",
+  favs:"MEMES, DIE MICH BESCHREIBEN"},
+ en:{facts:["No sign-up","Free","About 4 minutes","Your choices stay on your device"],
+  howE:"How it works",howT:"How the test works",how:["In each of the 10 rounds you see 4 well-known memes on the left.","Rank them on the right by how well they describe you – spot 1 fits best.",U.en.how3],
+  typenE:"Results",seite:(n)=>"Round "+n+" of 10",hint:"Tap or drag to the right",
+  pool:"Memes",ziel:"Describes me",platz:["Best","Spot 2","Spot 3","Least"],weiter:"Next",fertig:"Show result",reset:"Reset",
+  warum:"What your result is based on",plus:"Strength",acht:"Careful",story:"Share story picture",vs:"Let friends compare",kopier:"Copy link",rang:"Your full ranking",nochmal:"Restart test",
+  vsBanner:(n)=>"Someone sent you their result: <strong>"+n+"</strong>. Take the test and see how similar you are.",
+  vsT:"How similar you are",vsBeide:"Describes you both:",vsStreit:"Where you differ:",vsFreund:"Your friend is",
+  shareText:(n)=>"I'm "+n+". What about you?",vsText:(n)=>"I'm "+n+". Take the meme test – how similar are we?",
+  kopiert:"Link copied.",kopierFehl:"Copy failed – long-press the link:",geladen:"Picture saved – now post it to your story.",
+  storyFuss:"Which type are you?",lang:"Deutsch",gewinner:"ranked high twice",modellHinweis:"A fun test with memes, not a scientifically validated personality test. ",
+  favs:"MEMES THAT DESCRIBE ME"}
+};
+// ================= Grundlagen =================
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=START_LANG;
+try{const pl=new URLSearchParams(location.search).get('lang');if(pl==='de'||pl==='en')L=pl;}catch(e){}
+const t=()=>T[L];
+const M=D.memes, N=M.length;
+const memeIdx={};M.forEach((m,i)=>memeIdx[m.id]=i);
+const S_PROZENT=0.8;
+const typTitel=ty=>D.system==='mbti'?ty.id+' · '+ty[L].name:ty[L].name;
+// ================= Kennung (ref) und Zählung =================
+const params=new URLSearchParams(location.search);
+const REF=(params.get('ref')||'direkt').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,40)||'direkt';
+const REF_W=REF.endsWith('-w')?REF:REF+'-w';
+const gezaehlt={};
+let warteschlange=[],sendetGerade=false;
+function senden(path,title){warteschlange.push([path,title]);if(!sendetGerade)abarbeiten(0);}
+function abarbeiten(versuch){
+  sendetGerade=true;
+  if(!warteschlange.length){sendetGerade=false;return;}
+  let ok=false;try{ok=!!(window.goatcounter&&window.goatcounter.count);}catch(e){}
+  if(!ok){if(versuch<40)setTimeout(()=>abarbeiten(versuch+1),250);else{warteschlange=[];sendetGerade=false;}return;}
+  const [path,title]=warteschlange.shift();
+  try{window.goatcounter.count({path,title,event:true});}catch(e){}
+  setTimeout(()=>abarbeiten(0),60);
+}
+function zaehle(art,einmal=true){const key=D.system+'-'+art+'--'+REF;if(einmal&&gezaehlt[key])return;gezaehlt[key]=1;senden(key,D.system+': '+art+' ('+REF+')');}
+// Turnier der Memes: je gezeigtem Meme „gezeigt“ beim Start und „fertig“ am Ende
+function turnier(art){const key='t-'+art;if(gezaehlt[key])return;gezaehlt[key]=1;gezogen.forEach(i=>senden('turnier-'+D.system+'-'+art+'-'+M[i].id,'Turnier '+art+': '+M[i].name));}
+// ================= Zustand =================
+let gezogen=[], seiten=[], seite=0, reihe=[null,null,null,null], punkte=new Array(N).fill(null), vsCode=null;
+const gueltig=c=>typeof c==='string'&&/^[0-6x]{10,120}$/.test(c)&&(c.match(/[0-6]/g)||[]).length>=12;
+const code=p=>p.map(v=>v===null?'x':String(v)).join('');
+const vonCode=c=>{const a=new Array(N).fill(null);for(let i=0;i<N&&i<c.length;i++)a[i]=c[i]==='x'?null:Number(c[i]);return a;};
+function hashWerte(){const h=new URLSearchParams(location.hash.slice(1));return {vs:h.get('vs'),r:h.get('r')};}
+function auswertung(p){const z=zWerte(D,p);return {z,ty:typVon(D,z,p)};}
+// Balken je System: [{l: links, r: rechts, v: Prozent für links}]
+function balken(z){
+  if(D.system==='bigfive')return D.achsen.map(a=>{const v=prozentVon(z[a.id],S_PROZENT);return {titel:a[L],l:a[L+'_hi'],r:a[L+'_lo'],v};});
+  if(D.system==='mbti')return D.achsen.map(a=>{const v=prozentVon(z[a.quelle],S_PROZENT);return {titel:a.hi+' / '+a.lo,l:a.hi+' · '+a[L+'_hi'],r:a.lo+' · '+a[L+'_lo'],v};});
+  return enneaWerte(D,z).slice(0,3).map(x=>({titel:x.t[L].name,v:prozentVon(x.s,S_PROZENT),einfach:true}));
+}
+// ================= Darstellung =================
+// Bild: erst die hochgeladene Datei im gemeinsamen Ordner, dann (falls frei) imgflip, sonst neutrale Karte
+function ersatzHtml(m){return '<div class=ersatz><b>'+esc(m.name)+'</b><span>'+esc(m[L])+'</span></div>';}
+function bildHtml(m,cover){
+  const quellen=[D.bilder_basis+m.datei];if(m.img)quellen.push(m.img);
+  return '<img src="'+esc(quellen[0])+'" data-q="'+esc(quellen.slice(1).join('|'))+'" data-m="'+esc(m.id)+'" alt="'+esc(m.name)+'" referrerpolicy="no-referrer" decoding="async"'+(cover?' style="object-fit:cover"':'')+' onerror="bildFehler(this)">';
+}
+function bildFehler(img){const q=(img.dataset.q||'').split('|').filter(Boolean);if(q.length){img.dataset.q=q.slice(1).join('|');img.src=q[0];return;}const m=M[memeIdx[img.dataset.m]];img.outerHTML=ersatzHtml(m);}
+function memeHtml(i){const m=M[i];return '<div class="meme" data-i="'+i+'" tabindex="0" role="button" aria-label="'+esc(m.name)+'"><div class="bild">'+bildHtml(m)+'</div><div class="nm">'+esc(m.name)+'</div></div>';}
+function typUrl(ty){return D.basis+(L==='de'?'typ/'+ty.slug_de+'/':'en/type/'+ty.slug_en+'/');}
+// ================= Sprache =================
+function texte(){
+  const x=t(),u=U[L];
+  document.documentElement.lang=L;
+  $('t-eyebrow').textContent=u.eyebrow;$('t-h1').textContent=u.h1;$('t-sub').textContent=u.sub;
+  $('t-facts').innerHTML=x.facts.map(s=>'<span>'+esc(s)+'</span>').join('');
+  $('t-howE').textContent=x.howE;$('t-howT').textContent=x.howT;$('t-how').innerHTML=x.how.map((s,k)=>'<div class="step"><b>'+(k+1)+'</b><p>'+esc(s)+'</p></div>').join('');
+  $('t-typenE').textContent=x.typenE;$('t-typenT').textContent=u.typenT;
+  $('t-typen').innerHTML=D.typen.map(ty=>{const m=M[memeIdx[ty.meme]];return '<a class="tcard" href="'+esc(typUrl(ty))+'"><div class="th">'+bildHtml(m,true)+'</div><div class="t">'+esc(typTitel(ty))+'<small>'+esc(m.name)+'</small></div></a>';}).join('');
+  $('t-hint').textContent=x.hint;$('t-pool').textContent=x.pool;$('t-ziel').textContent=x.ziel;$('resetBtn').textContent=x.reset;
+  $('t-dein').textContent=u.dein;$('t-achsen').textContent=u.achsenT;$('t-warum').textContent=x.warum;$('t-plus').textContent=x.plus;$('t-acht').textContent=x.acht;
+  $('storyBtn').textContent=x.story;$('vsBtn').textContent=x.vs;$('kopierBtn').textContent=x.kopier;$('t-rang').textContent=x.rang;$('nochmalBtn').textContent=x.nochmal;
+  $('langBtn').textContent=x.lang;
+  if(vsCode){const ty=auswertung(vonCode(vsCode)).ty;$('vsBanner').innerHTML=x.vsBanner(esc(typTitel(ty)));$('vsBanner').classList.remove('hide');}
+  $('fuss').innerHTML=L==='de'?FUSS_DE:FUSS_EN;
+  if(!$('s-sort').classList.contains('hide'))zeichnen();
+  if(!$('s-erg').classList.contains('hide'))ergebnisZeigen();
+}
+$('langBtn').onclick=()=>{L=L==='de'?'en':'de';texte();};
+// ================= Ablauf =================
+function zeige(id){['s-sort','s-erg'].forEach(s=>$(s).classList.toggle('hide',s!==id));$('info').classList.toggle('hide',id==='s-erg');}
+function neu(){
+  gezogen=ziehen(D);seiten=rundenPlan(gezogen);
+  seite=0;punkte=new Array(N).fill(null);gezogen.forEach(i=>punkte[i]=0);reihe=[null,null,null,null];
+  delete gezaehlt['t-gezeigt'];delete gezaehlt['t-fertig'];
+  zeige('s-sort');zeichnen();
+}
+function zeichnen(){
+  const x=t(),R=seiten.length;
+  $('seiteTxt').textContent=x.seite(seite+1);
+  $('prog').style.width=((seite+(reihe.filter(v=>v!==null).length/4))/R*100)+'%';
+  $('poolListe').innerHTML=seiten[seite].map(i=>reihe.includes(i)?'<div class="feld leer"></div>':'<div class="feld">'+memeHtml(i)+'</div>').join('');
+  $('zielListe').innerHTML=reihe.map((i,pos)=>i===null?'<div class="feld" data-pos="'+pos+'"><div class="platzlabel"><b>'+(pos+1)+'</b>'+esc(x.platz[pos])+'</div></div>':'<div class="feld voll" data-pos="'+pos+'"><span class="nr">'+(pos+1)+'</span>'+memeHtml(i)+'</div>').join('');
+  const voll=reihe.every(v=>v!==null);
+  $('weiterBtn').textContent=seite<R-1?x.weiter:x.fertig;$('weiterBtn').disabled=!voll;
+  const leer=reihe.every(v=>v===null);
+  $('resetBtn').classList.toggle('hide',leer);$('t-hint').classList.toggle('hide',!leer);
+}
+function ablegen(i,pos){
+  const von=reihe.indexOf(i);const alt=reihe[pos];
+  if(von===pos)return;
+  if(von>=0)reihe[von]=alt;
+  reihe[pos]=i;
+  zaehle('start');zaehle('nutzung');turnier('gezeigt');zeichnen();
+}
+function zurueck(i){const von=reihe.indexOf(i);if(von<0)return;reihe[von]=null;zeichnen();}
+function seiteFertig(){
+  if(!reihe.every(v=>v!==null))return;
+  reihe.forEach((i,pos)=>{punkte[i]+=3-pos;});
+  if(seite<seiten.length-1){seite++;reihe=[null,null,null,null];zeichnen();const top=$('seiteTxt').getBoundingClientRect().top+window.scrollY-80;if(window.scrollY>top)window.scrollTo({top,behavior:'smooth'});}
+  else{const c=code(punkte);try{history.replaceState(null,'',location.pathname+location.search+'#r='+c+(vsCode?'&vs='+vsCode:''));}catch(e){}zaehle('fertig');turnier('fertig');if(vsCode)zaehle('vergleich');zeige('s-erg');ergebnisZeigen();window.scrollTo(0,0);}
+}
+$('weiterBtn').onclick=seiteFertig;
+$('resetBtn').onclick=()=>{reihe=[null,null,null,null];zeichnen();};
+$('nochmalBtn').onclick=()=>{try{history.replaceState(null,'',location.pathname+location.search+(vsCode?'#vs='+vsCode:''));}catch(e){}neu();window.scrollTo(0,0);};
+// ================= Ziehen und Tippen =================
+let zug=null;
+const board=document.querySelector('.board');
+board.addEventListener('pointerdown',e=>{
+  const el=e.target.closest('.meme');if(!el)return;
+  const r=el.getBoundingClientRect();
+  zug={el,i:+el.dataset.i,x0:e.clientX,y0:e.clientY,dx:e.clientX-r.left,dy:e.clientY-r.top,w:r.width,h:r.height,aktiv:false,id:e.pointerId,ziel:null};
+  try{el.setPointerCapture(e.pointerId);}catch(_){}
+});
+board.addEventListener('pointermove',e=>{
+  if(!zug||e.pointerId!==zug.id)return;
+  if(!zug.aktiv){if(Math.hypot(e.clientX-zug.x0,e.clientY-zug.y0)<8)return;zug.aktiv=true;
+    zug.el.classList.add('ziehen');zug.el.style.width=zug.w+'px';zug.el.style.height=zug.h+'px';}
+  zug.el.style.left=(e.clientX-zug.dx)+'px';zug.el.style.top=(e.clientY-zug.dy)+'px';
+  const unter=document.elementFromPoint(e.clientX,e.clientY);
+  const feld=unter&&unter.closest?unter.closest('#zielListe .feld'):null;
+  const pool=unter&&unter.closest?unter.closest('#pool'):null;
+  document.querySelectorAll('#zielListe .feld').forEach(f=>f.classList.toggle('drop',f===feld));
+  $('pool').classList.toggle('drop',!!pool&&reihe.includes(zug.i));
+  zug.ziel=feld?{pos:+feld.dataset.pos}:(pool?{pool:true}:null);
+  e.preventDefault();
+});
+function zugEnde(e,abbruch){
+  if(!zug||(e&&e.pointerId!==zug.id))return;
+  const z=zug;zug=null;
+  document.querySelectorAll('#zielListe .feld').forEach(f=>f.classList.remove('drop'));$('pool').classList.remove('drop');
+  if(z.aktiv){
+    z.el.classList.remove('ziehen');z.el.style.cssText='';
+    if(!abbruch&&z.ziel&&z.ziel.pos!==undefined)ablegen(z.i,z.ziel.pos);
+    else if(!abbruch&&z.ziel&&z.ziel.pool)zurueck(z.i);
+    else zeichnen();
+  }else tippen(z.i);
+}
+board.addEventListener('pointerup',e=>zugEnde(e,false));
+board.addEventListener('pointercancel',e=>zugEnde(e,true));
+function tippen(i){
+  if(reihe.includes(i)){zurueck(i);return;}
+  const frei=reihe.indexOf(null);if(frei>=0)ablegen(i,frei);
+}
+board.addEventListener('click',e=>{if(e.detail===0){const m=e.target.closest('.meme');if(m)tippen(+m.dataset.i);}});
+board.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const m=e.target.closest('.meme');if(m){e.preventDefault();tippen(+m.dataset.i);}}});
+// ================= Ergebnis =================
+function aktuellerCode(){const h=hashWerte();return gueltig(h.r)?h.r:code(punkte);}
+// Memes, die das Ergebnis tragen: weit oben eingeordnet und in Richtung des Typs
+function top3(p,ty){const r=typRichtung(D,ty);const v=i=>MERKMALE.reduce((s,k)=>s+(M[i].w[k]||0)*r[k],0);return M.map((m,i)=>i).filter(i=>p[i]!==null&&v(i)>0).sort((a,b)=>(p[b]-p[a])||(v(b)-v(a))).slice(0,3);}
+function balkenHtml(b){
+  if(b.einfach)return '<div class="ax"><div class="l"><b>'+esc(b.titel)+'</b><span>'+b.v+' %</span></div><div class="b"><i style="width:'+b.v+'%"></i></div></div>';
+  return '<div class="ax"><div class="l"><b>'+esc(b.titel)+'</b><span>'+(b.v>=50?esc(b.l)+' '+b.v:esc(b.r)+' '+(100-b.v))+' %</span></div><div class="b"><i style="width:'+b.v+'%"></i></div><div class="zwei"><span>'+esc(b.l)+'</span><span>'+esc(b.r)+'</span></div></div>';
+}
+function ergebnisZeigen(){
+  const x=t();const p=vonCode(aktuellerCode());const {z,ty}=auswertung(p);const mm=M[memeIdx[ty.meme]];
+  $('ergName').textContent=typTitel(ty);$('ergText').textContent=ty[L].text;
+  $('ergMeme').innerHTML=bildHtml(mm);
+  $('ergPlus').textContent=ty[L].plus;$('ergAcht').textContent=ty[L].achtung;
+  $('achsen').innerHTML=balken(z).map(balkenHtml).join('');
+  $('warum').innerHTML=top3(p,ty).map(i=>{const m=M[i];return '<li><div class="th">'+bildHtml(m,true)+'</div><div><strong>'+esc(m.name)+'</strong><small>'+esc(m[L])+'</small></div></li>';}).join('');
+  const order=M.map((m,i)=>i).filter(i=>p[i]!==null).sort((a,b)=>p[b]-p[a]||a-b);
+  $('rangliste').innerHTML=order.map(i=>'<li>'+esc(M[i].name)+' <span class="muted">('+p[i]+'/6)</span></li>').join('');
+  if(vsCode){
+    const q=vonCode(vsCode);const zq=zWerte(D,q);const tq=typVon(D,zq,q);
+    const axDiff=MERKMALE.reduce((s,k)=>s+Math.abs(z[k]-zq[k]),0)/MERKMALE.length;
+    const wert=Math.max(0,Math.min(100,Math.round(100*(1-axDiff/0.8))));
+    const beide=M.filter((m,i)=>p[i]!==null&&q[i]!==null&&p[i]>=5&&q[i]>=5).map(m=>m.name);
+    const streit=M.filter((m,i)=>p[i]!==null&&q[i]!==null&&Math.abs(p[i]-q[i])>=4).map(m=>m.name);
+    $('vergleich').innerHTML='<div class="eyebrow">'+esc(x.vsT)+'</div><div class="zahl">'+wert+' %</div><p class="muted">'+esc(x.vsFreund)+' <strong>'+esc(typTitel(tq))+'</strong></p>'+(beide.length?'<p><strong>'+esc(x.vsBeide)+'</strong> '+esc(beide.join(', '))+'</p>':'')+(streit.length?'<p><strong>'+esc(x.vsStreit)+'</strong> '+esc(streit.join(', '))+'</p>':'');
+    $('vergleich').classList.remove('hide');
+  }else $('vergleich').classList.add('hide');
+}
+function teilenUrl(){
+  const c=aktuellerCode();const ty=auswertung(vonCode(c)).ty;
+  return typUrl(ty)+'?ref='+encodeURIComponent(REF_W)+'#vs='+c;
+}
+function meldung(s){$('msg').textContent=s;}
+async function kopieren(text){
+  try{await navigator.clipboard.writeText(text);meldung(t().kopiert);return true;}catch(e){}
+  try{const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');ta.remove();if(ok){meldung(t().kopiert);return true;}}catch(e){}
+  $('msg').innerHTML=esc(t().kopierFehl)+'<br><span style="user-select:all;word-break:break-all">'+esc(text)+'</span>';return false;
+}
+$('vsBtn').onclick=async()=>{
+  const ty=auswertung(vonCode(aktuellerCode())).ty;const url=teilenUrl();zaehle('teilen',false);
+  if(navigator.share){try{await navigator.share({title:U[L].marke,text:t().vsText(typTitel(ty)),url});return;}catch(e){if(e&&e.name==='AbortError')return;}}
+  kopieren(t().vsText(typTitel(ty))+' '+url);
+};
+$('kopierBtn').onclick=()=>{zaehle('teilen',false);kopieren(teilenUrl());};
+// ================= Story-Bild (nur eigene Grafik, keine fremden Bilder) =================
+function storyCanvas(){
+  const x=t();const p=vonCode(aktuellerCode());const {z,ty}=auswertung(p);
+  const W=1080,H=1920,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
+  const F='Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif';
+  g.fillStyle='#f6f6f4';g.fillRect(0,0,W,H);
+  g.fillStyle='#111318';g.fillRect(0,0,W,620);
+  g.fillStyle='#e4472b';g.fillRect(90,170,90,10);
+  g.textAlign='left';g.fillStyle='#ffffff';g.font='600 40px '+F;g.fillText(U[L].storyKopf,90,250);
+  g.font='800 '+(typTitel(ty).length>22?84:100)+'px '+F;wrap(g,typTitel(ty),90,380,W-180,108);
+  const bs=balken(z);const hoch=150+bs.length*112;
+  g.fillStyle='#ffffff';rund(g,70,680,W-140,hoch,28);g.fill();g.strokeStyle='#e4e4e0';g.lineWidth=2;g.stroke();
+  g.fillStyle='#6b7079';g.font='600 34px '+F;g.fillText(U[L].achsenT.toUpperCase(),130,760);
+  bs.forEach((b,k)=>{const y=860+k*112;const txt=b.einfach?b.titel:(b.v>=50?b.l:b.r);const v=b.einfach?b.v:Math.max(b.v,100-b.v);
+    g.textAlign='left';g.fillStyle='#111318';g.font='600 42px '+F;g.fillText(txt,130,y);
+    g.textAlign='right';g.fillText(v+' %',W-130,y);g.fillStyle='#ececE8';rund(g,130,y+24,W-260,18,9);g.fill();g.fillStyle='#e4472b';rund(g,130,y+24,Math.max(18,(W-260)*(b.einfach?b.v:b.v)/100),18,9);g.fill();});
+  const y0=680+hoch+90;
+  g.textAlign='left';g.fillStyle='#6b7079';g.font='600 34px '+F;g.fillText(x.favs,90,y0);
+  g.fillStyle='#111318';g.font='600 44px '+F;top3(p,ty).forEach((i,k)=>g.fillText((k+1)+'.  '+M[i].name,90,y0+80+k*70));
+  g.fillStyle='#111318';g.fillRect(0,H-200,W,200);
+  g.fillStyle='#ffffff';g.font='700 50px '+F;g.fillText(x.storyFuss,90,H-115);
+  g.fillStyle='#bfc2c8';g.font='500 38px '+F;g.fillText(D.basis.replace(/^https?:\/\//,'').replace(/\/$/,''),90,H-60);
+  return c;
+}
+function rund(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath();}
+function wrap(g,text,x,y,max,lh){const w=text.split(' ');let line='',yy=y;w.forEach(wd=>{const test=line?line+' '+wd:wd;if(g.measureText(test).width>max&&line){g.fillText(line,x,yy);line=wd;yy+=lh;}else line=test;});g.fillText(line,x,yy);}
+$('storyBtn').onclick=async()=>{
+  zaehle('teilen',false);
+  const ty=auswertung(vonCode(aktuellerCode())).ty;
+  const blob=await new Promise(r=>storyCanvas().toBlob(r,'image/png'));
+  if(!blob){meldung('PNG?');return;}
+  const datei=new File([blob],D.system+'-typ.png',{type:'image/png'});
+  if(navigator.canShare&&navigator.canShare({files:[datei]})){try{await navigator.share({files:[datei],text:t().shareText(typTitel(ty))+' '+teilenUrl()});return;}catch(e){if(e&&e.name==='AbortError')return;}}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=D.system+'-typ.png';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},2000);meldung(t().geladen);
+};
+// ================= Start: der Test beginnt direkt auf der Hauptseite =================
+(function init(){
+  const h=hashWerte();
+  if(gueltig(h.vs))vsCode=h.vs;
+  neu();
+  texte();
+  if(gueltig(h.r)){punkte=vonCode(h.r);zeige('s-erg');ergebnisZeigen();}
+})();
+</script>
+</body>
+</html>
